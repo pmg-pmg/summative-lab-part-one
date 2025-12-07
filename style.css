@@ -1,0 +1,30 @@
+#projects img{
+flex:1 1 auto;
+max-width:10%
+}
+#header h1{
+    text-align:center;
+}
+body{
+     font-family: Tahoma, sans-serif;
+    background: rgb(55, 138, 94)
+}
+.grid-container{
+    display:grid;
+    grid-template-columns: 200px 1fr 250px;
+    grid-template-rows: 100px auto 50px;
+}
+.grid-container img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 5px solid #667eea;
+    background: #f0f0f0;
+}
+#contact-info{
+background-color: antiquewhite;
+padding: 20px;
+text-align:center;
+}
